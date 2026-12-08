@@ -30,40 +30,58 @@ CHECKPOINT_MODELS=(
 UNET_MODELS=(
     ## "https://civitai.com/api/download/models/2587255?type=Model&format=GGUF&size=full&fp=fp16" # Smooth Mix Wan 2.2 I2V v2.0 GGUF - HIGH Q6_K
     ## "https://huggingface.co/BigDannyPt/WAN-2.2-SmoothMix-GGUF/resolve/main/I2V/v2.0/High/SmoothMix_I2V_v2_High-Q6_K.gguf"
-    "https://huggingface.co/BigDannyPt/WAN-2.2-SmoothMix-GGUF/resolve/main/I2V/v2.0/High/SmoothMix_I2V_v2_High-Q8_0.gguf"
+    ## "https://huggingface.co/BigDannyPt/WAN-2.2-SmoothMix-GGUF/resolve/main/I2V/v2.0/High/SmoothMix_I2V_v2_High-Q8_0.gguf"
     ## "https://civitai.red/api/download/models/2520801?fileId=2408635" # WAN 2.2 EnhancedNSFW fastmove v2 q6k h
     ## "https://huggingface.co/Bedovyy/dasiwaWAN22I2V14B-GGUF/resolve/RadiantCrush/LowNoise/dasiwaWAN22I2V14B_radiantcrushLow-Q6_K.gguf"
-    "https://huggingface.co/Bedovyy/dasiwaWAN22I2V14B-GGUF/resolve/RadiantCrush/LowNoise/dasiwaWAN22I2V14B_radiantcrushLow-Q8_0.gguf"
+    ## "https://huggingface.co/Bedovyy/dasiwaWAN22I2V14B-GGUF/resolve/RadiantCrush/LowNoise/dasiwaWAN22I2V14B_radiantcrushLow-Q8_0.gguf"
     ## "https://huggingface.co/darksidewalker/DaSiWa-WAN2.2-I2V/resolve/main/Distilled/GGUF/v11/DasiwaWAN22I2V14BLightspeed_snatchkissHighV11-Q6_K.gguf" # dasiwa snatchkiss high v11
     ## "https://huggingface.co/darksidewalker/DaSiWa-WAN2.2-I2V/resolve/main/Distilled/GGUF/v11/DasiwaWAN22I2V14BLightspeed_snatchkissLowV11-Q6_K.gguf" # dasiwa snatchkiss low v11
+    "https://huggingface.co/TenStrip/LTX2.3-10Eros/resolve/main/INT8%20diffusion_models/10Eros_v1.4_DMD_int8_convrot.safetensors?download=true" # ltx 2.3 10eros
 )
 
 TEXT_ENCODERS=(
-    "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+    ## "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+    "https://huggingface.co/szwagros/SoL-Refiner-LTX-2.3-One-Step-int8-convrot/resolve/main/text_encoders/gemma3-12b-with-proj-sol-refiner-ltx-2.3-one-step-comfy-int8-convrot.safetensors"
+    "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/text_encoders/ltx-2.3_text_projection_bf16.safetensors"
 )
 
 CLIP_VISION=(
-    "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/clip_vision/clip_vision_h.safetensors"
+    ## "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/clip_vision/clip_vision_h.safetensors"
 )
 
 LORA_MODELS=(
-    "https://civitai.red/api/download/models/2073605?type=Model&format=SafeTensor" # WAN General NSFW model - 2.2 HIGH v0.08a nightly
-    "https://civitai.com/api/download/models/2230125?type=Model&format=SafeTensor" # breast play - HIGH v2
-    "https://civitai.com/api/download/models/2098405?type=Model&format=SafeTensor" # Wan 2.2/2.1 POV Missionary
-    "https://huggingface.co/MonsterMMORPG/Wan_GGUF/resolve/250a6663d2cd3b7106d5c21ab70badee21f378e7/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64_fixed.safetensors"
-    "https://huggingface.co/xChenNing/Wan21-Anti-Realistic-Transformation/resolve/main/Wan21-Anti-Realistic-Transformation-720p-rank256.safetensors" # Wan2.1-Anti-Realistic-Transformation
+    ## "https://civitai.red/api/download/models/2073605?type=Model&format=SafeTensor" # WAN General NSFW model - 2.2 HIGH v0.08a nightly
+    ## "https://civitai.com/api/download/models/2230125?type=Model&format=SafeTensor" # breast play - HIGH v2
+    ## "https://civitai.com/api/download/models/2098405?type=Model&format=SafeTensor" # Wan 2.2/2.1 POV Missionary
+    ## "https://huggingface.co/MonsterMMORPG/Wan_GGUF/resolve/250a6663d2cd3b7106d5c21ab70badee21f378e7/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64_fixed.safetensors"
+    ## "https://huggingface.co/xChenNing/Wan21-Anti-Realistic-Transformation/resolve/main/Wan21-Anti-Realistic-Transformation-720p-rank256.safetensors" # Wan2.1-Anti-Realistic-Transformation
+    "https://civitai.red/api/download/models/2809357?fileId=2695218" # LTX 2.4 - Anime Flat Style
+    "https://civitai.red/api/download/models/2952846?fileId=2832136" # LTX 2.3 - I2V Better Physics PhysLTX
+    "https://huggingface.co/chilkersion/2929dance/resolve/main/2524953/3009782/hentai_voice_ltx23_v2.comfy.safetensors"
+    "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/loras/ltx-2.3-22b-distilled-1.1_lora-dynamic_fro09_avg_rank_111_bf16.safetensors"
 )
 
 VAE_MODELS=(
-    "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors"
+    ## "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors"
+    "https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8/resolve/main/split/vae/ltx25_uncensored_video_vae.safetensors"
+    "https://huggingface.co/ChrisColeTech/LTX-2.5-uncensored-v1.1-FP8/resolve/main/split/vae/ltx25_uncensored_audio_vae.safetensors"
+    "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/vae/taeltx2_3.safetensors"
 )
 
 UPSCALE_MODELS=(
-    "https://huggingface.co/Kim2091/2x-AnimeSharpV4/resolve/main/2x-AnimeSharpV4_Fast_RCAN_PU.safetensors"
+    ## "https://huggingface.co/Kim2091/2x-AnimeSharpV4/resolve/main/2x-AnimeSharpV4_Fast_RCAN_PU.safetensors"
 )
 
 CONTROLNET_MODELS=(
     
+)
+
+DIFFUSION_UPSCALE_MODELS=(
+    "https://huggingface.co/ChrisColeTech/LTX-2.3-uncensored-v1.4-FP8/resolve/main/split/latent_upscale_models/ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
+)
+
+FRAME_INTERPOLATION=(
+    "https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/rife_v4.26_heavy.safetensors"
 )
 
 ### DO NOT EDIT BELOW HERE UNLESS YOU KNOW WHAT YOU ARE DOING ###
@@ -103,6 +121,12 @@ function provisioning_start() {
     provisioning_get_models \
         "${WORKSPACE}/ComfyUI/models/upscale_models" \
         "${UPSCALE_MODELS[@]}"
+    provisioning_get_models \
+        "${WORKSPACE}/ComfyUI/models/diffusion_upscale_models" \
+        "${DIFFUSION_UPSCALE_MODELS[@]}"
+    provisioning_get_models \
+        "${WORKSPACE}/ComfyUI/models/frame_interpolation" \
+        "${FRAME_INTERPOLATION[@]}"
     provisioning_print_end
 }
 
