@@ -76,7 +76,7 @@ CONTROLNET_MODELS=(
     
 )
 
-DIFFUSION_UPSCALE_MODELS=(
+LATENT_UPSCALE_MODELS=(
     "https://huggingface.co/ChrisColeTech/LTX-2.3-uncensored-v1.4-FP8/resolve/main/split/latent_upscale_models/ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
 )
 
@@ -122,8 +122,8 @@ function provisioning_start() {
         "${WORKSPACE}/ComfyUI/models/upscale_models" \
         "${UPSCALE_MODELS[@]}"
     provisioning_get_models \
-        "${WORKSPACE}/ComfyUI/models/diffusion_upscale_models" \
-        "${DIFFUSION_UPSCALE_MODELS[@]}"
+        "${WORKSPACE}/ComfyUI/models/latent_upscale_models" \
+        "${LATENT_UPSCALE_MODELS[@]}"
     provisioning_get_models \
         "${WORKSPACE}/ComfyUI/models/frame_interpolation" \
         "${FRAME_INTERPOLATION[@]}"
