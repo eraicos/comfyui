@@ -41,7 +41,7 @@ UNET_MODELS=(
 
 TEXT_ENCODERS=(
     ## "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
-    "https://huggingface.co/szwagros/SoL-Refiner-LTX-2.3-One-Step-int8-convrot/resolve/main/text_encoders/gemma3-12b-with-proj-sol-refiner-ltx-2.3-one-step-comfy-int8-convrot.safetensors"
+    "https://huggingface.co/DreamFast/gemma-3-12b-it-heretic/resolve/main/comfyui/gemma_3_12B_it_heretic_fp8_e4m3fn.safetensors"
     "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/text_encoders/ltx-2.3_text_projection_bf16.safetensors"
 )
 
@@ -55,7 +55,7 @@ LORA_MODELS=(
     ## "https://civitai.com/api/download/models/2098405?type=Model&format=SafeTensor" # Wan 2.2/2.1 POV Missionary
     ## "https://huggingface.co/MonsterMMORPG/Wan_GGUF/resolve/250a6663d2cd3b7106d5c21ab70badee21f378e7/Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64_fixed.safetensors"
     ## "https://huggingface.co/xChenNing/Wan21-Anti-Realistic-Transformation/resolve/main/Wan21-Anti-Realistic-Transformation-720p-rank256.safetensors" # Wan2.1-Anti-Realistic-Transformation
-    "https://civitai.red/api/download/models/2809357?fileId=2695218" # LTX 2.4 - Anime Flat Style
+    "https://civitai.red/api/download/models/2809357?fileId=2695218" # LTX 2.3 - Anime Flat Style
     "https://civitai.red/api/download/models/2952846?fileId=2832136" # LTX 2.3 - I2V Better Physics PhysLTX
     "https://huggingface.co/chilkersion/2929dance/resolve/main/2524953/3009782/hentai_voice_ltx23_v2.comfy.safetensors"
     "https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/loras/ltx-2.3-22b-distilled-1.1_lora-dynamic_fro09_avg_rank_111_bf16.safetensors"
@@ -77,11 +77,11 @@ CONTROLNET_MODELS=(
 )
 
 LATENT_UPSCALE_MODELS=(
-    "https://huggingface.co/ChrisColeTech/LTX-2.3-uncensored-v1.4-FP8/resolve/main/split/latent_upscale_models/ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
+    ## "https://huggingface.co/ChrisColeTech/LTX-2.3-uncensored-v1.4-FP8/resolve/main/split/latent_upscale_models/ltx-2.3-spatial-upscaler-x2-1.1.safetensors"
 )
 
 FRAME_INTERPOLATION=(
-    "https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/rife_v4.26_heavy.safetensors"
+    ## "https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/rife_v4.26_heavy.safetensors"
 )
 
 ### DO NOT EDIT BELOW HERE UNLESS YOU KNOW WHAT YOU ARE DOING ###
