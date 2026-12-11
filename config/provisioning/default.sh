@@ -30,13 +30,15 @@ CHECKPOINT_MODELS=(
 UNET_MODELS=(
     ## "https://civitai.com/api/download/models/2587255?type=Model&format=GGUF&size=full&fp=fp16" # Smooth Mix Wan 2.2 I2V v2.0 GGUF - HIGH Q6_K
     ## "https://huggingface.co/BigDannyPt/WAN-2.2-SmoothMix-GGUF/resolve/main/I2V/v2.0/High/SmoothMix_I2V_v2_High-Q6_K.gguf"
-    "https://huggingface.co/BigDannyPt/WAN-2.2-SmoothMix-GGUF/resolve/main/I2V/v2.0/High/SmoothMix_I2V_v2_High-Q8_0.gguf"
+    ## "https://huggingface.co/BigDannyPt/WAN-2.2-SmoothMix-GGUF/resolve/main/I2V/v2.0/High/SmoothMix_I2V_v2_High-Q8_0.gguf"
     ## "https://civitai.red/api/download/models/2520801?fileId=2408635" # WAN 2.2 EnhancedNSFW fastmove v2 q6k h
     ## "https://huggingface.co/Bedovyy/dasiwaWAN22I2V14B-GGUF/resolve/RadiantCrush/LowNoise/dasiwaWAN22I2V14B_radiantcrushLow-Q6_K.gguf"
-    "https://huggingface.co/Bedovyy/dasiwaWAN22I2V14B-GGUF/resolve/RadiantCrush/LowNoise/dasiwaWAN22I2V14B_radiantcrushLow-Q8_0.gguf"
+    ## "https://huggingface.co/Bedovyy/dasiwaWAN22I2V14B-GGUF/resolve/RadiantCrush/LowNoise/dasiwaWAN22I2V14B_radiantcrushLow-Q8_0.gguf"
     ## "https://huggingface.co/darksidewalker/DaSiWa-WAN2.2-I2V/resolve/main/Distilled/GGUF/v11/DasiwaWAN22I2V14BLightspeed_snatchkissHighV11-Q6_K.gguf" # dasiwa snatchkiss high v11
     ## "https://huggingface.co/darksidewalker/DaSiWa-WAN2.2-I2V/resolve/main/Distilled/GGUF/v11/DasiwaWAN22I2V14BLightspeed_snatchkissLowV11-Q6_K.gguf" # dasiwa snatchkiss low v11
     ## "https://huggingface.co/TenStrip/LTX2.3-10Eros/resolve/main/INT8%20diffusion_models/10Eros_v1.4_DMD_int8_convrot.safetensors?download=true" # ltx 2.3 10eros
+    "https://huggingface.co/hyutsa/smoothMixWan22I2VT2V_i2v/resolve/main/smoothMixWan22I2VT2V_i2vHigh.safetensors"
+    "https://huggingface.co/darksidewalker/DaSiWa-WAN2.2-I2V/resolve/main/Distilled/FP8/v05/DasiwaWAN22I2V14BLightspeed_radiantcrushLowV5.safetensors"
 )
 
 TEXT_ENCODERS=(
@@ -81,7 +83,7 @@ LATENT_UPSCALE_MODELS=(
 )
 
 FRAME_INTERPOLATION=(
-    "https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/rife_v4.26_heavy.safetensors"
+    ## "https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/rife_v4.26_heavy.safetensors"
 )
 
 ### DO NOT EDIT BELOW HERE UNLESS YOU KNOW WHAT YOU ARE DOING ###
